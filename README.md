@@ -11,10 +11,35 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
+1. Start a New Design
+Open Autodesk Fusion 360 and create a new design. Set the document units to match the units specified in the drawing’s title block. Save the design with an appropriate name, such as EX 4.2 Cup and Stand.
+2. Select the Sketch Plane
+●In the Design workspace, select Create Sketch.
+●Choose the Front plane (XZ plane) so the cup and stand’s side profile is visible in the sketch.
+●Turn on the origin and sketch grid if they are not visible. The model will be symmetrical about a vertical centerline.
+3. Draw the Revolve Axis
+●Select the Line tool and draw a vertical line through the origin.
+●Convert the line to Construction geometry, or use the sketch’s center axis.
+●This line will be the axis around which the side profile is revolved.
+4. Sketch the Base Profile●Begin at the centerline near the bottom of the model and draw one half of the base’s cross-section.
+●Draw the short flat bottom and the sloped outer edge shown in the front view.
+●Use the Line tool for straight edges and apply the slope angle shown in the drawing.
+●Dimension the base using the given measurements, including the Ø2.73 diameter and the 6.79° slope.
+●Add the 1.25 dimension where it applies to the base profile.
+●Close the base outline back to the centerline so it forms part of a closed cross-section.
+5. Sketch the Stem
+●From the center of the base, draw the two vertical edges of the narrow stem.
+●Keep the stem centered on the revolve axis.
+●Dimension its height and width according to the drawing. The front view shows the stem joining the base to the underside of the cup.
+●Connect the top of the stem to the bottom of the cup profile, ensuring the whole cross-section remains closed.
+6. Sketch the Cup’s Outer Profile
+●From the top of the stem, draw the underside of the cup and the outer curved wall.
+●Use Arc or Three-Point Arc to create the rounded bowl profile shown in the drawing.
+●Dimension the curve using the radius marked R12.
+●Draw the top rim and set its outside diameter to Ø2.41 as shown.
+●Use constraints such as Tangent, Coincident, and Horizontal to keep the curve and rim connected smoothly.
+7. Sketch the Cup’s Inner Profile
+Starting at the inside edge of the rim, draw
 ![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
